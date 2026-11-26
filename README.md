@@ -2,7 +2,7 @@
 
 ---
 **RECORRIDOS NORMALES**
-1. Por filas (izquierda - derecha)
+1. [ ] **Por filas** (`izquierda → derecha`, desde arriba)
 2. Por columnas (arriba - abajo)
 3. Por filas (derecha - izquierda)
 4. Por columnas (abajo - arriba)
